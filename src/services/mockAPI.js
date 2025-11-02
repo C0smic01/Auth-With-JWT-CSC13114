@@ -17,7 +17,7 @@ const MOCK_USER_DATA = {
   name: 'Demo User',
   email: 'demo@example.com',
   role: 'user',
-  joinedAt: '2024-01-15'
+  joinedAt: '03-11-2025'
 };
 
 // Generate mock JWT token
