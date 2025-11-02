@@ -29,3 +29,4 @@ Use these credentials to log in:
 - **Password:** password123
 
 ### Deploy to Hosting Platforms
+https://auth-jwt-c0smic.vercel.app/
